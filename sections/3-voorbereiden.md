@@ -1,5 +1,8 @@
+<!-- .slide: data-background="img/background/conference-room.jpg" data-background-color="black" data-background-opacity="0.3"-->
 
-# Je talk voorbereiden
+# Je talk voor-bereiden
+
+<https://www.pexels.com/photo/photo-of-people-gathering-in-room-2833037/> <!-- .element: class="attribution" -->
 
 ---
 
@@ -63,7 +66,7 @@ notes:
   * Weinig tekst
   * Grote tekst
   * Goed contrast
-    * [ ] Zoek die website over contrast even op
+    * zie https://colourcontrast.cc/
   * Wees voorzichtig met animaties
   * Liever visueel dan tekstueel
   * Plaatjes moeten ondersteunen, niet herhalen

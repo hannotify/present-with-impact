@@ -1,5 +1,8 @@
+<!-- .slide: data-background="img/background/conference-room.jpg" data-background-color="black" data-background-opacity="0.3"-->
 
 # Je talk geven
+
+<https://www.pexels.com/photo/photo-of-people-gathering-in-room-2833037/> <!-- .element: class="attribution" -->
 
 ---
 

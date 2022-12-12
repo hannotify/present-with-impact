@@ -49,17 +49,21 @@ notes:
 
 ## Even voorstellen
 
-* Hanno
-* IT Consultant 15 jaar
-* Conferentiespreker, 55 talks gedaan in 6 jaar
-* Community-lead Java- en Sprekerscommunity
+* Hanno <!-- .element: class="fragment fade-in-then-semi-out" -->
+* IT Consultant 15 jaar <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Conferentiespreker <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Community-lead Java- en Sprekerscommunity <!-- .element: class="fragment fade-in-then-semi-out" -->
+
+notes:
+
+* Conferentiespreker: 55 talks in 6 jaar
 
 ---
 
 # Agenda
 
-* Wat is impact?
-* Je presentatie voorbereiden
-* Je presentatie geven
-* Case study: verbeter Hanno's afstudeerpresentatie!
-* Q&A
+* Wat is impact? <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Je presentatie voorbereiden <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Je presentatie geven <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Case study: verbeter Hanno's afstudeerpresentatie! <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Q&A <!-- .element: class="fragment fade-in-then-semi-out" -->
