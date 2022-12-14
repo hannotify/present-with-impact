@@ -14,25 +14,25 @@ notes:
 <table>
     <thead>
         <tr>
-            <th>Content</th>
-            <th>Delivery</th>
+            <th>Inhoud</th>
+            <th>Overbrenging</th>
         </tr>
     </thead>
     <tbody>
         <tr class="fragment fade-in-then-semi-out">
-            <td align="right">Wat je vertelt</td>
-            <td align="right">Hoe je het vertelt</td>
+            <td align="right"><strong>Wat</strong> je vertelt</td>
+            <td align="right"><strong>Hoe</strong> je het vertelt</td>
         </tr>
         <tr class="fragment fade-in-then-semi-out">
             <td align="right">Belangrijk</td>
-            <td align="right"><strong>Nog</strong> belangrijker!</td>
+            <td align="right">Belangrijker</td>
         </tr>   
     </tbody>
 </table>
 
 notes:
 
-* Delivery is een soort fundament waarom je je content bouwt, een vereiste voordat je content kunt delen.
+* Overbrenging is een soort fundament waaromheen je je inhoud bouwt, een vereiste voordat je inhoud kunt delen.
 
 ---
 
@@ -40,8 +40,8 @@ notes:
 
 ## De 80-20 regel
 
-<blockquote class="explanation">
-    Delivery bepaalt 80% van je impact, content bepaalt 20%.
+<blockquote class="explanation" class="fragment">
+    Overbrenging bepaalt <strong>80%</strong> van je impact, inhoud bepaalt <strong>20%</strong>.
 </blockquote>
 
 <https://www.pexels.com/photo/macbook-pro-beside-spiral-notebook-669616/> <!-- .element: class="attribution" -->
@@ -49,18 +49,21 @@ notes:
 notes:
 
 * Mijn stelling: bij presenteren bestaat er ook een 80-20 regel.
-* Delivery bepaalt 80% van je impact, content bepaalt 20%.
-* Dat betekent ook dat je deze percentages moet terugzien in je voorbereiding.
+* Overbrenging bepaalt 80% van je impact, inhound bepaalt slechts 20%.
+  
+> Voorbeeld: DOOM in Java.
+> Voorbeeld: Conferentiefeedback: "Could have been awesome, sadly it wasn't"
+
+* Dat betekent ook dat je deze percentages zou moeten terugzien in je voorbereiding.
 * 80% van je tijd moet in het voorbereiden van je 'delivery' zitten.
-* En dat is precies wat ik zelf miste toen ik op school zat. Ik bereidde alleen de inhoud voor en vergat over de delivery na te denken.
+* En dit is nou **precies** wat ik zelf miste toen ik op school zat. Ik bereidde alleen de inhoud voor en vergat over de overbrenging na te denken.
 
 ---
 
-<!-- .slide: data-background="img/background/package-delivery.jpg" data-background-color="black" data-background-opacity="1.0"-->
+<!-- .slide: data-background="img/background/package-delivery.jpg" data-background-color="black" data-background-opacity="0.7"-->
 
 <https://pxhere.com/nl/photo/586234> <!-- .element: class="attribution" -->
 
 notes: 
 
-Vergelijk: het bezorgen van een pakketje. Of een acteur die zijn tekst leert. In beide gevallen is delivery minstens zo belangrijk, zo niet belangrijker dan de content.
-https://davidprice.com/2020/11/04/which-is-more-important-when-you-speak-or-present-content-or-delivery/
+Vergelijk: het bezorgen van een pakketje. Of een acteur die zijn tekst leert. In beide gevallen is overbrenging minstens zo belangrijk, zo niet belangrijker dan de inhoud.

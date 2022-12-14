@@ -20,8 +20,44 @@ note:
   * Speaker notes
 * Tweede scherm:
   * Slides
-  
-Hi, my name is Hanno. 
+
+---
+
+<!-- .slide: data-background="img/background/blind-ignites-nicolai.jpg" data-background-color="black" data-background-opacity="1.0"-->
+
+notes: 
+
+* In mei van dit jaar was ik op Devoxx UK in Londen
+* Veel presentaties gezien over tech
+* Best een aantal die geen impact maakten
+* Maar de Blind Ignites maakten wel impact
+* Sterker nog: iedereen zat ademloos te luisteren
+* En ze gingen niet eens over technologie
+
+---
+
+<!-- .slide: data-background="img/background/blind-ignites-hanno.jpg" data-background-color="black" data-background-opacity="1.0"-->
+
+notes:
+
+"Kijk, weer zo'n idioot met zo'n dom hoedje op"
+
+---
+
+<!-- .slide: data-background="img/background/hanno-guitar-devoxx.jpg" data-background-color="black" data-background-opacity="0.3" -->
+
+## Even voorstellen
+
+**Hanno** <!-- .element: class="fragment" -->
+
+* IT Consultant 15 jaar <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Technology Advocate <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Community-lead Java- en Sprekerscommunity <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Muzikant <!-- .element: class="fragment fade-in-then-semi-out" -->
+
+notes:
+
+* Technology Advocate: 55 talks in 6 jaar
 
 ---
 
@@ -45,25 +81,14 @@ notes:
 
 ---
 
-<!-- .slide: data-background="img/background/hanno-guitar-devoxx.jpg" data-background-color="black" data-background-opacity="0.3" -->
-
-## Even voorstellen
-
-* Hanno <!-- .element: class="fragment fade-in-then-semi-out" -->
-* IT Consultant 15 jaar <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Conferentiespreker <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Community-lead Java- en Sprekerscommunity <!-- .element: class="fragment fade-in-then-semi-out" -->
-
-notes:
-
-* Conferentiespreker: 55 talks in 6 jaar
-
----
-
 # Agenda
 
 * Wat is impact? <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Je presentatie voorbereiden <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Je presentatie geven <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Case study: verbeter Hanno's afstudeerpresentatie! <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Case study <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Q&A <!-- .element: class="fragment fade-in-then-semi-out" -->
+
+notes:
+
+Case Study: verbeter Hanno's oude presentaties

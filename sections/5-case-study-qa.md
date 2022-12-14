@@ -1,7 +1,6 @@
 <!-- .slide: data-background="img/background/conference-room.jpg" data-background-color="black" data-background-opacity="0.3"-->
 
 # Case study
-## Hanno's afstudeerpresentatie
 
 <https://www.pexels.com/photo/photo-of-people-gathering-in-room-2833037/> <!-- .element: class="attribution" -->
 
@@ -17,17 +16,21 @@ notes:
 
 ---
 
-## Op zoek naar nog meer tips?
+## Meer tips
 
-* [Herain Patel: Who am I? Think again](https://www.ted.com/talks/hetain_patel_who_am_i_think_again)
-* [David JP Phillips: How to avoid death by PowerPoint](https://youtu.be/Iwpi1Lm6dFo)
+* [David Price: Which is more important when you speak: content or delivery?](https://davidprice.com/2020/11/04/which-is-more-important-when-you-speak-or-present-content-or-delivery) <!-- .element: class="fragment fade-in-then-semi-out" -->
+* [Herain Patel: Who am I? Think again](https://www.ted.com/talks/hetain_patel_who_am_i_think_again) <!-- .element: class="fragment fade-in-then-semi-out" -->
+
+* [David JP Phillips: How to avoid death by PowerPoint](https://youtu.be/Iwpi1Lm6dFo) <!-- .element: class="fragment fade-in-then-semi-out" -->
+
 
 ---
 
 # Q&A
 
 * Vraag hulp bij de [#sprekerscommunity](https://infosupport.slack.com/archives/C5WNZ40UT) op Slack
-* Open Q&A
+* Open Q&A <!-- .element: class="fragment fade-in-then-semi-out" -->
+
 
 ---
 
@@ -53,4 +56,3 @@ notes:
                 href="mailto:hanno.embregts@infosupport.com">hanno.embregts@infosupport.com</a></td>
     </tr>
 </table>
-

@@ -8,38 +8,57 @@
 
 ## Voor je presentatie begint
 
+* Wat trek je aan? <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Kom op tijd! <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Check infrastructuur <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Gebruik de laatste tien minuten goed <!-- .element: class="fragment fade-in-then-semi-out" -->
+
 notes:
 
-* Voor je presentatie begint
-  * Wat trek je aan?
-  * Kom op tijd!
-  * Check infrastructuur
-    * Maak een praatje met de audio engineer
-    * Soundcheck, videocheck
-  * De laatste tien minuten
-    * Angstplasje :)
-    * Maak een praatje met je publiek
-    * Telefoon op stil
-    * Start een timer zodra je begint
+* Wat trek je aan?
+  * Val niet te veel uit de toon (zowel te netjes als te slordig kan fataal zijn!)
+* Kom op tijd!
+* Check infrastructuur
+  * Zaalindeling 
+  * Maak een praatje met de audio engineer
+  * Soundcheck, videocheck
+* Gebruik de laatste tien minuten goed
+  * Angstplasje :)
+  * Maak een praatje met je publiek
+  * Telefoon op stil
+  * Start een timer zodra je begint
 
 ---
 
 ## Storytelling
 
+* Ons brein is erop ingesteld om verhalen beter te onthouden dan saaie, zich herhalende inhoud. <!-- .element: class="fragment fade-in-then-semi-out" -->
+
+<small class="fragment fade-in-then-semi-out">
+(<a href="http://www.emeraldinsight.com/doi/abs/10.1108/02756660310508155">http://www.emeraldinsight.com/doi/abs/10.1108/02756660310508155</a>)
+</small>
+
+* Is altijd een goede start <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Een persoonlijk verhaal komt altijd beter over dan iets anders <!-- .element: class="fragment fade-in-then-semi-out" -->
+
 notes: 
 
-* Storytelling
-  * Ons brein heeft aanleg om verhalen beter te onthouden dan saaie, herhalende inhoud.
+* Ons brein heeft aanleg om verhalen beter te onthouden dan saaie, herhalende inhoud.
   * Wetenschappelijk bewezen: http://www.emeraldinsight.com/doi/abs/10.1108/02756660310508155
   * Verhalen zijn onweerstaanbaar voor ons, omdat we onze fantasie moeten gebruiken om ze te volgen
   * Je ziet deze techniek daarom veel gebruikt worden in TED Talks
-  * Dus dompel je publiek onder in een verhaal!
-  * Het begin van je presentatie is altijd goed
-  * Persoonlijke verhalen zijn altijd beter
+* Dus dompel je publiek onder in een verhaal!
+* Het begin van je presentatie is altijd goed
+* Persoonlijke verhalen zijn altijd beter
 
 ---
 
-## Lengte
+## Lengte en timing
+
+* Uitlopen is erger dan eerder klaar zijn <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Ruim tijd in voor vragen <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Bereid optionele stukken aan het einde voor, die je kunt overslaan <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Zet target timings in de speaker notes <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 notes:
 
@@ -47,6 +66,7 @@ notes:
   * Uitlopen is erger dan eerder klaar zijn
   * Ruim tijd in voor vragen
   * Bereid optionele stukken aan het einde voor, die je kunt overslaan
+  * Target timings in speaker notes
 
 ---
 
@@ -54,13 +74,12 @@ notes:
 
 notes:
 
-* Lichaamshouding
-  * Handen in de zakken - nonchalant, onbetrouwbaar
-    * We vertrouwen mensen meer als we hun handen zien
-  * Armen over elkaar - gesloten
-  * Handen in de zij - arrogant
-  * Gebaren
-  * Bewegen in de ruimte
+* Handen in de zakken - nonchalant, onbetrouwbaar
+  * We vertrouwen mensen meer als we hun handen zien
+* Armen over elkaar - gesloten
+* Handen in de zij - arrogant
+* Gebaren
+* Bewegen in de ruimte
 
 ---
 
@@ -68,10 +87,9 @@ notes:
 
 notes:
 
-* Stemgebruik
-  * Voorkom monotoon spreken
-  * Spreek net iets langzamer en zorgvuldiger dan je normaal zou doen
-  * Vooral als het online is!
+* Voorkom monotoon spreken
+* Spreek net iets langzamer en zorgvuldiger dan je normaal zou doen
+* Vooral als het online is!
 
 ---
 
@@ -79,27 +97,33 @@ notes:
 
 notes:
 
-* Oogcontact
-  * Kijk je publiek aan! (niet 'eroverheen kijken')
-  * Lach!
-  * Zie je publiek als individuele luisteraars
-  * Betrek iedereen in de conversatie
-  * Maak oogcontact lang genoeg voor connectie
-  * Maar kijk weg als iemand zich ongemakkelijk voelt
-  * https://www.slidegenius.com/blog/importance-eye-contact-presentations/
+* Kijk je publiek aan! (niet 'eroverheen kijken')
+* Lach, probeer wat plezier te maken
+* Zie je publiek als individuele luisteraars
+* Betrek iedereen in de conversatie
+* Maak oogcontact lang genoeg voor connectie
+* Maar kijk weg als iemand zich ongemakkelijk voelt
+* https://www.slidegenius.com/blog/importance-eye-contact-presentations/
 
 ---
 
-## Is het erg als ik nerveus ben?
+## Ik ben nerveus, wat nu?
+
+<span class="fragment fade-in-then-semi-out">
+
+<blockquote>
+There are two types of speakers: those that are nervous and those that are liars.
+</blockquote>
+
+<p>- Mark Twain</p>
+</span>
 
 notes:
 
-* Nervositeit
-  * Vertel je publiek dat je nerveus bent? Slim?
-  * Nee, alle sprekers zijn nerveus.
+* Vertel je publiek dat je nerveus bent? Slim?
+* Nee, alle sprekers zijn nerveus.
 
-> There are two types of speakers: those that are nervous and those that are liars
-- Mark Twain
+[slide]
 
 ---
 
@@ -107,9 +131,9 @@ notes:
 
 notes:
 
-* Voorlezen van slides?
-  * In principe niet
-  * Quotes WEL voorlezen
+* In principe niet
+* Quotes WEL voorlezen
+* Speaker notes kan, is beter dan slides voorlezen
 
 ---
 
@@ -117,8 +141,7 @@ notes:
 
 notes:
 
-* Omgaan met vragen
-  * Direct vs. aan het eind? Voor- en nadelen?
-  * Blijf eerlijk bij het antwoorden
-  * Tijd voor vragen is niet verplicht; je kunt ook na je tijdslot nog beschikbaar zijn voor vragen. 
-  * Goede call-to-action is even sterk.
+* Direct vs. aan het eind? Voor- en nadelen?
+* Blijf eerlijk bij het antwoorden
+* Tijd voor vragen is niet verplicht; je kunt ook na je tijdslot nog beschikbaar zijn voor vragen. 
+* Goede call-to-action is even sterk.
