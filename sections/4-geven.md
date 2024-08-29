@@ -53,6 +53,18 @@ notes:
 
 ---
 
+<!-- .slide: data-background="img/background/red-car-brand-new-front.jpg" data-background-color="black" data-background-opacity="1.0" data-background-size="contain" -->
+
+---
+
+<!-- .slide: data-background="img/background/red-car-with-damage.jpeg" data-background-color="black" data-background-opacity="1.0" data-background-size="contain" -->
+
+---
+
+<!-- .slide: data-background="img/background/two-red-cars.jpeg" data-background-color="black" data-background-opacity="1.0" data-background-size="contain" -->
+
+---
+
 ## Lengte en timing
 
 * Uitlopen is erger dan eerder klaar zijn <!-- .element: class="fragment fade-in-then-semi-out" -->
@@ -107,6 +119,16 @@ notes:
 
 ---
 
+## Inclusiviteit en diversiteit
+
+notes:
+
+* In West-Europa zul je vaak veel mannen in de zaal zien, maar vrouwen en genderdiverse mensen zijn net zo welkom.
+* Voelen ze zich net zo welkom als je de zaal adresseert met "jongens" of (Engels) "you guys"/"fellas"?
+* Gebruik "mensen", "publiek" of (Engels) "folks", "friends"
+
+---
+
 ## Ik ben nerveus, wat nu?
 
 <span class="fragment fade-in-then-semi-out">
@@ -142,6 +164,7 @@ notes:
 notes:
 
 * Direct vs. aan het eind? Voor- en nadelen?
+* Herhaal de vraag bij microfoongebruik
 * Blijf eerlijk bij het antwoorden
 * Tijd voor vragen is niet verplicht; je kunt ook na je tijdslot nog beschikbaar zijn voor vragen. 
 * Goede call-to-action is even sterk.

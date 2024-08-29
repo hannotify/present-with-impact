@@ -57,7 +57,7 @@ Geef een metavoorbeeld:
 
 ---
 
-<!-- .slide: data-background="img/pyramid-principle.png" data-background-color="black" data-background-opacity="1.0"-->
+<!-- .slide: data-background="img/pyramid-principle.png" data-background-color="white" data-background-opacity="1.0" data-background-size="contain" -->
 
 <https://www.myconsultingoffer.org/case-study-interview-prep/pyramid-principle/> <!-- .element: class="attribution" -->
 
@@ -118,6 +118,7 @@ notes:
   * zie https://colourcontrast.cc/
 * Wees voorzichtig met animaties
 * Liever visueel dan tekstueel
+  * maar kijk uit met potentieel pijnlijke onderwerpen (oorlog in Ukraine)  
 * Plaatjes moeten ondersteunen
 * Attributions, links en further reading
 * Contactinformatie

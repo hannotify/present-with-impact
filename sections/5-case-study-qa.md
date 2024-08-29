@@ -19,7 +19,7 @@ notes:
 ## Meer tips
 
 * [David Price: Which is more important when you speak: content or delivery?](https://davidprice.com/2020/11/04/which-is-more-important-when-you-speak-or-present-content-or-delivery) <!-- .element: class="fragment fade-in-then-semi-out" -->
-* [Herain Patel: Who am I? Think again](https://www.ted.com/talks/hetain_patel_who_am_i_think_again) <!-- .element: class="fragment fade-in-then-semi-out" -->
+* [Hetain Patel & Yuyu Rau: Who am I? Think again](https://www.ted.com/talks/hetain_patel_who_am_i_think_again) <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 * [David JP Phillips: How to avoid death by PowerPoint](https://youtu.be/Iwpi1Lm6dFo) <!-- .element: class="fragment fade-in-then-semi-out" -->
 
@@ -28,7 +28,8 @@ notes:
 
 # Q&A
 
-* Vraag hulp bij de [#sprekerscommunity](https://infosupport.slack.com/archives/C5WNZ40UT) op Slack
+* Vraag hulp bij de Sprekerscommunity op [Slack](https://infosupport.slack.com/archives/C5WNZ40UT) of [knowNow](https://knownow.infosupport.com/display/SPREEK/Sprekers+Community+Home)
+  * Activiteiten zoals: kennissessies, Talk Marketplace, Speaker Mentoring
 * Open Q&A <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 

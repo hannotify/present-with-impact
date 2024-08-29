@@ -3,8 +3,9 @@
 
 <table>
     <tr>
-        <td style="vertical-align: middle;">Hanno Embregts</td>
-        <td style="text-align: right;"><img width="20%" data-src="img/icons/twitter-white.png" class="no-background"/></td>
+        <td style="text-align: right; vertical-align: middle;" width="40%">Hanno Embregts</td>
+        <td style="text-align: left; padding: 0 0 0 0; vertical-align: middle;"><img width="16%" data-src="img/logos/ace-associate-spade.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/><img width="22%" data-src="img/logos/java-champion.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/></td>
+        <td style="text-align: right;"><img width="45%" data-src="img/icons/twitter-white.png" class="no-background" style="margin-top: 35px"/></td>
         <td style="vertical-align: middle; padding: 0 0 0 0"><a href="https://www.twitter.com/hannotify">@hannotify</a></td>
     </tr>
 </table>
@@ -16,6 +17,7 @@ note:
 *Voorbereidingen*:
 
 * Verbind Spotlight met de Logitech-software.
+* Zet PowerPoint klaar.
 * Eerste scherm:
   * Speaker notes
 * Tweede scherm:
@@ -50,9 +52,10 @@ notes:
 
 **Hanno** <!-- .element: class="fragment" -->
 
-* IT Consultant 15 jaar <!-- .element: class="fragment fade-in-then-semi-out" -->
+* IT Consultant 16 jaar <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Technology Advocate <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Community-lead Java- en Sprekerscommunity <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Java Champion & Oracle ACE <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Community-lead Sprekerscommunity <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Muzikant <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 notes:
