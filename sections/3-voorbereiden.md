@@ -74,22 +74,59 @@ Je kunt niet altijd voorkomen dat je publiek zich af en toe verveelt.
 Maar hier wil je het zeker niet.
 Dus grijp de aandacht direct.
 
+---
+
+## Wat werkt niet?
+
+note:
+
+Jezelf eindeloos voorstellen met alles erop en eraan
+
 * Moet je direct alles over jezelf en je bedrijf vertellen?
 * Ben jij het belangrijkste? of je bedrijf? of je onderzoek?
-* Je moet je kredietwaardigheid tonen, om je presentatie geloofwaardig over te laten komen.
-* Begin met waarde voor het publiek - je geloofwaardigheid volgt dan vanzelf.
 * Stel jezelf voor in het midden. Of aan het einde. Of noem alleen je naam.
   * https://juliehansen.live/dump-corporate-selfie/
+* Ik snap het, want je denkt dat je jezelf daarmee geloofwaardiger maakt.
+* Maar dat bewijs je sneller door je publiek direct waarde aan te bieden.
+* Je geloofwaardigheid komt dan vanzelf.
+
+Hakkelen, stamelen, je laten afleiden door tijdsdruk/omgeving/microfoon etc.
+
+* Vergelijk het met netwerken in een kroeg.
+* Je stapt op een groep mensen af, en wat zeg je dan?
+* [voorstellen]
+* Of zeg je: "Wat ik gisteren toch heb meegemaakt!"
+* En de rest komt vanzelf.
+
+---
+
+## Wat werkt wel?
+
+* "Once upon a time" <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Controversieel feit poneren <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Een vraag, waar iedereen het antwoord op wil weten <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Een voorwerp gebruiken <!-- .element: class="fragment fade-in-then-semi-out" -->
+
+Het doel: de interactie met je publiek op gang krijgen! <!-- .element: class="fragment fade-in-then-semi-out" -->
+
+<br/>
+<small class="fragment">
+  (Conor Neil - How to start a speech? -
+  <a href="https://youtu.be/w82a1FT5o88">youtu.be/w82a1FT5o88</a>)
+</small>
+
+note:
+Deze manieren zijn niet het doel op zich, maar moeten het doel dienen.
 
 ---
 
 ### Wissel regelmatig tussen werkvormen
 
-  * Informatie zenden <!-- .element: class="fragment fade-in-then-semi-out" -->
-  * Storytelling <!-- .element: class="fragment fade-in-then-semi-out" -->
-  * Audio/video <!-- .element: class="fragment fade-in-then-semi-out" -->
-  * Demo <!-- .element: class="fragment fade-in-then-semi-out" -->
-  * Interactie met publiek <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Informatie zenden <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Storytelling <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Audio/video <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Demo <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Interactie met publiek <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 ---
 
@@ -129,12 +166,37 @@ notes:
 ## Speaker notes
 
 * Kunnen helpen om je verhaal snel te leren <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Komt beter over als je ze niet nodig hebt <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Toegegeven: Het komt beter over als je ze niet nodig hebt <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Maar: beter speaker notes als geheugensteun dan je slide zelf <!-- .element: class="fragment fade-in-then-semi-out" -->
-
 
 
 notes:
 
 * Kunnen helpen om je verhaal snel te leren
 * Komt beter over als je ze niet nodig hebt
+
+---
+
+## Het einde
+
+Opnieuw een belangrijk moment
+
+---
+
+## Wat werkt niet?
+
+notes:
+
+Wat denken jullie? 
+
+## Ingaan tegen het badkuipmodel
+
+* "Oh, ik zie dat het tijd is. zijn er nog vragen?"
+
+---
+
+## Wat werkt wel? 
+
+* Takeaways (3-5) <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Call to action <!-- .element: class="fragment fade-in-then-semi-out" -->
+* 'Cirkel rond' (refereer naar je opening) <!-- .element: class="fragment fade-in-then-semi-out" -->

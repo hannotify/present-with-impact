@@ -3,16 +3,19 @@
 
 <table>
     <tr>
-        <td style="text-align: right; vertical-align: middle;" width="40%">Hanno Embregts</td>
-        <td style="text-align: left; padding: 0 0 0 0; vertical-align: middle;"><img width="16%" data-src="img/logos/ace-associate-spade.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/><img width="22%" data-src="img/logos/java-champion.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/></td>
-        <td style="text-align: right;"><img width="45%" data-src="img/icons/twitter-white.png" class="no-background" style="margin-top: 35px"/></td>
-        <td style="vertical-align: middle; padding: 0 0 0 0"><a href="https://www.twitter.com/hannotify">@hannotify</a></td>
+        <td style="text-align: right; vertical-align: middle;" width="36%">Hanno Embregts</td>
+        <td style="text-align: left; padding: 0 0 0 0; vertical-align: middle;">
+            <img width="16%" data-src="img/logos/ace-pro-spade.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/>
+            <img width="20%" data-src="img/logos/java-champion.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/>
+        </td>
+        <td style="vertical-align: middle; text-align: right;"><img width="35%" data-src="img/icons/bluesky.png" class="no-background" style="margin-top: 35px"/></td>
+        <td style="vertical-align: middle; padding: 0 0 0 0"><a href="https://bsky.app/profile/hanno.codes">@hanno.codes</a></td>
     </tr>
 </table>
 <img data-src="img/logos/info-support.png" width="25%" class="no-background"/>
 <br/>
 
-note:
+notes:
 
 *Voorbereidingen*:
 
@@ -25,11 +28,15 @@ note:
 
 ---
 
+<!-- .slide: data-background="img/background/package-delivery.jpg" data-background-color="black" data-background-opacity="1.0" -->
+
+---
+
 <!-- .slide: data-background="img/background/blind-ignites-nicolai.jpg" data-background-color="black" data-background-opacity="1.0"-->
 
 notes: 
 
-* In mei van dit jaar was ik op Devoxx UK in Londen
+* In mei van 2022 was ik op Devoxx UK in Londen
 * Veel presentaties gezien over tech
 * Best een aantal die geen impact maakten
 * Maar de Blind Ignites maakten wel impact
@@ -52,15 +59,15 @@ notes:
 
 **Hanno** <!-- .element: class="fragment" -->
 
-* IT Consultant 16 jaar <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Technology Advocate <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Java Champion & Oracle ACE <!-- .element: class="fragment fade-in-then-semi-out" -->
+* IT Consultant sinds 2007 <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Technology Advocate sinds 2016 <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Java Champion & Oracle ACE Pro <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Community-lead Sprekerscommunity <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Muzikant <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 notes:
 
-* Technology Advocate: 55 talks in 6 jaar
+* Technology Advocate: 19 talks, 78 apperances in 8 jaar
 
 ---
 
