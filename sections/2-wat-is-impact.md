@@ -66,4 +66,4 @@ notes:
 
 notes: 
 
-Vergelijk: het bezorgen van een pakketje. Of een acteur die zijn tekst leert. In beide gevallen is overbrenging minstens zo belangrijk, zo niet belangrijker dan de inhoud.
+Vergelijk: het bezorgen van een pakketje. Of een acteur die hun tekst leert. In beide gevallen is overbrenging minstens zo belangrijk, zo niet belangrijker dan de inhoud.

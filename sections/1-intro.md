@@ -20,7 +20,7 @@ notes:
 *Voorbereidingen*:
 
 * Verbind Spotlight met de Logitech-software.
-* Zet PowerPoint klaar.
+* Zet PowerPoint klaar (twee presentaties)
 * Eerste scherm:
   * Speaker notes
 * Tweede scherm:
@@ -29,6 +29,10 @@ notes:
 ---
 
 <!-- .slide: data-background="img/background/package-delivery.jpg" data-background-color="black" data-background-opacity="1.0" -->
+
+notes:
+
+Wist je dat 83% van alle publieke presentaties niet de maximale impact maken die er in potentie in zat?
 
 ---
 
@@ -67,7 +71,7 @@ notes:
 
 notes:
 
-* Technology Advocate: 19 talks, 78 apperances in 8 jaar
+* Technology Advocate: 22 talks, 94 appearances in 9 jaar
 
 ---
 

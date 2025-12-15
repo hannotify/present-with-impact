@@ -53,7 +53,8 @@ Geef een metavoorbeeld:
 
 * "Presentatie-impact wordt vooral bepaald door de manier van overbrenging"
 * Doom in Java
-* Feedback van bezoekers in een grafische weergave
+
+Dit is extra belangrijk wanneer je publiek niet kan _wachten_ om de conclusie te horen.
 
 ---
 
@@ -103,9 +104,9 @@ Hakkelen, stamelen, je laten afleiden door tijdsdruk/omgeving/microfoon etc.
 ## Wat werkt wel?
 
 * "Once upon a time" <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Controversieel feit poneren <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Een vraag, waar iedereen het antwoord op wil weten <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Een voorwerp gebruiken <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Controversieel feit poneren <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 Het doel: de interactie met je publiek op gang krijgen! <!-- .element: class="fragment fade-in-then-semi-out" -->
 
@@ -116,7 +117,16 @@ Het doel: de interactie met je publiek op gang krijgen! <!-- .element: class="fr
 </small>
 
 note:
+Vraag: welke manier gebruikte ik aan het begin?
+
 Deze manieren zijn niet het doel op zich, maar moeten het doel dienen.
+
+---
+
+<!-- .slide: data-background-color="#efefef" data-background-opacity="0.6" -->
+
+![83 percent](img/background/83-percent.webp)
+<https://www.teepublic.com/sticker/4968-barneys-83> <!-- .element: class="attribution" -->
 
 ---
 
@@ -138,6 +148,16 @@ Deze manieren zijn niet het doel op zich, maar moeten het doel dienen.
 
 <https://colourcontrast.cc> <!-- .element: class="fragment fade-in-then-semi-out" -->
 
+notes:
+
+* Weinig tekst
+* Grote tekst
+* Goed contrast
+  * zie https://colourcontrast.cc/
+  * AA: minimum contrast
+  * AAA: enhanced contrast
+  * houdt ook rekening met kleurenblindheid! (probeer maar eens rood-op-groen)
+
 ---
 
 ## Tips voor je slide deck
@@ -149,10 +169,6 @@ Deze manieren zijn niet het doel op zich, maar moeten het doel dienen.
 
 notes:
 
-* Weinig tekst
-* Grote tekst
-* Goed contrast
-  * zie https://colourcontrast.cc/
 * Wees voorzichtig met animaties
 * Liever visueel dan tekstueel
   * maar kijk uit met potentieel pijnlijke onderwerpen (oorlog in Ukraine)  

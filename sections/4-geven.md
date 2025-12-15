@@ -86,12 +86,14 @@ notes:
 
 notes:
 
+Kies een houding die comfortabel is voor jou. Probeer dynamisch te presenteren (gebaren gebruiken en bewegen in de ruimte), maar blijf jezelf.
+
+Voorkom in ieder geval het volgende:
+
 * Handen in de zakken - nonchalant, onbetrouwbaar
   * We vertrouwen mensen meer als we hun handen zien
 * Armen over elkaar - gesloten
 * Handen in de zij - arrogant
-* Gebaren
-* Bewegen in de ruimte
 
 ---
 
@@ -99,9 +101,12 @@ notes:
 
 notes:
 
-* Voorkom monotoon spreken
-* Spreek net iets langzamer en zorgvuldiger dan je normaal zou doen
-* Vooral als het online is!
+Wees opnieuw jezelf, maar voorkom het volgende:
+
+* Monotoon spreken
+* Snel spreken.
+* Spreek liever net iets langzamer en zorgvuldiger dan je normaal zou doen
+  * Vooral als je presentatie online is!
 
 ---
 
