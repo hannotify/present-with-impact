@@ -19,7 +19,7 @@ notes:
 ## Meer tips
 
 * [David Price: Which is more important when you speak: content or delivery?](https://davidprice.com/2020/11/04/which-is-more-important-when-you-speak-or-present-content-or-delivery) <!-- .element: class="fragment fade-in-then-semi-out" -->
-* [Hetain Patel & Yuyu Rau: Who am I? Think again](https://www.ted.com/talks/hetain_patel_who_am_i_think_again) <!-- .element: class="fragment fade-in-then-semi-out" -->
+* [Will Stephen: How to sound smart in your TEDx talk](https://www.youtube.com/watch?v=8S0FDjFBj8o) <!-- .element: class="fragment fade-in-then-semi-out" -->
 * [David JP Phillips: How to avoid death by PowerPoint](https://youtu.be/Iwpi1Lm6dFo) <!-- .element: class="fragment fade-in-then-semi-out" -->
 * [Conor Neil: How to start a speech](https://youtu.be/w82a1FT5o88">youtu.be/w82a1FT5o88) <!-- .element: class="fragment fade-in-then-semi-out" -->
 * [Mohammed Qahtani: The power of words](https://youtu.be/w82a1FT5o88">youtu.be/w82a1FT5o88) <!-- .element: class="fragment fade-in-then-semi-out" -->
