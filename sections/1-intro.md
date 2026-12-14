@@ -8,7 +8,7 @@
             <img width="16%" data-src="img/logos/ace-pro-spade.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/>
             <img width="20%" data-src="img/logos/java-champion.png" class="no-background" style="margin-top: 30px; vertical-align: middle;"/>
         </td>
-        <td style="vertical-align: middle; text-align: right;"><img width="35%" data-src="img/icons/bluesky.png" class="no-background" style="margin-top: 35px"/></td>
+        <td style="vertical-align: middle; text-align: right;"><i class="fa-brands fa-bluesky"></i></td>
         <td style="vertical-align: middle; padding: 0 0 0 0"><a href="https://bsky.app/profile/hanno.codes">@hanno.codes</a></td>
     </tr>
 </table>
@@ -25,6 +25,7 @@ notes:
   * Speaker notes
 * Tweede scherm:
   * Slides
+* Test audio
 
 ---
 
@@ -32,7 +33,12 @@ notes:
 
 notes:
 
-Wist je dat 83% van alle publieke presentaties niet de maximale impact maken die er in potentie in zat?
+83 procent.
+83 procent van alle presentaties laten hun publiek teleurgesteld achter.
+Dat blijkt uit onderzoek.
+83% van alle publieke presentaties met de potentie om hun publiek maximaal te bereiken, maakten niet voldoende impact.
+
+Daarom ben ik ervan overtuigd dat impact maken met een presentatie veel belangrijker is dan goede inhoud vertellen.
 
 ---
 

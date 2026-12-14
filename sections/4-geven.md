@@ -82,44 +82,45 @@ notes:
 
 ---
 
-## Lichaamshouding
+## En hoe zit het met...?
+
+* Lichaamshouding
+* Stemgebruik
+* Oogcontact
 
 notes:
 
-Kies een houding die comfortabel is voor jou. Probeer dynamisch te presenteren (gebaren gebruiken en bewegen in de ruimte), maar blijf jezelf.
+Je **zelfbewust** voelen kan een belemmering zijn voor je spreekvaardigdheid.
+Doe vooral wat voor jou natuurlijk voelt. 
+
+## Lichaamshouding
+
+Probeer dynamisch te presenteren (gebaren gebruiken en bewegen in de ruimte), maar blijf jezelf.
 
 Voorkom in ieder geval het volgende:
 
 * Handen in de zakken - nonchalant, onbetrouwbaar
-  * We vertrouwen mensen meer als we hun handen zien
+  * **We vertrouwen mensen meer als we hun handen zien**
 * Armen over elkaar - gesloten
 * Handen in de zij - arrogant
 
----
-
 ## Stemgebruik
 
-notes:
-
-Wees opnieuw jezelf, maar voorkom het volgende:
+Wees jezelf, maar voorkom het volgende:
 
 * Monotoon spreken
 * Snel spreken.
 * Spreek liever net iets langzamer en zorgvuldiger dan je normaal zou doen
   * Vooral als je presentatie online is!
 
----
-
 ## Oogcontact
-
-notes:
 
 * Kijk je publiek aan! (niet 'eroverheen kijken')
 * Lach, probeer wat plezier te maken
 * Zie je publiek als individuele luisteraars
-* Betrek iedereen in de conversatie
-* Maak oogcontact lang genoeg voor connectie
-* Maar kijk weg als iemand zich ongemakkelijk voelt
+* Betrek iedereen in de conversatie (sla niet steeds dezelfde persoon over)
+* Maak oogcontact lang genoeg voor connectie, maar niet te lang
+* En als iemand je onzeker maakt, kijk dan ook naar de 'jaknikkers'
 * https://www.slidegenius.com/blog/importance-eye-contact-presentations/
 
 ---

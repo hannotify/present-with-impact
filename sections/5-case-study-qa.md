@@ -21,14 +21,14 @@ notes:
 * [David Price: Which is more important when you speak: content or delivery?](https://davidprice.com/2020/11/04/which-is-more-important-when-you-speak-or-present-content-or-delivery) <!-- .element: class="fragment fade-in-then-semi-out" -->
 * [Will Stephen: How to sound smart in your TEDx talk](https://www.youtube.com/watch?v=8S0FDjFBj8o) <!-- .element: class="fragment fade-in-then-semi-out" -->
 * [David JP Phillips: How to avoid death by PowerPoint](https://youtu.be/Iwpi1Lm6dFo) <!-- .element: class="fragment fade-in-then-semi-out" -->
-* [Conor Neil: How to start a speech](https://youtu.be/w82a1FT5o88">youtu.be/w82a1FT5o88) <!-- .element: class="fragment fade-in-then-semi-out" -->
+* [Philipp Humm: How to Start a Speech That Makes People Whisper 'Damn, that's good.'](https://www.youtube.com/watch?v=9HJ0AHfx7BE) <!-- .element: class="fragment fade-in-then-semi-out" -->
 * [Mohammed Qahtani: The power of words](https://youtu.be/w82a1FT5o88">youtu.be/w82a1FT5o88) <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 ---
 
 # Q&A
 
-* Vraag hulp bij de Sprekerscommunity op [Slack](https://infosupport.slack.com/archives/C5WNZ40UT) of [knowNow](https://knownow.infosupport.com/display/SPREEK/Sprekers+Community+Home)
+* Vraag hulp bij de Sprekerscommunity op [Connect](https://connect.isig.info/groep/sprekers-community/20) of [knowNow](https://knownow.infosupport.com/display/SPREEK/Sprekers+Community+Home)
   * Activiteiten zoals: kennissessies, Talk Marketplace, Speaker Mentoring
 * Open Q&A <!-- .element: class="fragment fade-in-then-semi-out" -->
 
@@ -36,36 +36,34 @@ notes:
 
 ## Thank you! 🙂
 
-<table>
-    <tr>
-        <td style="text-align: right; vertical-align: middle;"><img width="20%"
-                data-src="img/icons/slide-deck.png" class="no-background" /></td>
-        <td style="vertical-align: middle;"><a
-                href="https://knownow.infosupport.com/display/SPREEK/Presenteer+met+impact">knownow.infosupport.com</a>
-        </td>
-    </tr>
-    <tr>
-        <td style="text-align: right; vertical-align: middle;"><img width="20%"
-                data-src="img/icons/website.png" class="no-background" /></td>
-        <td style="vertical-align: middle;"><a
-                href="https://hanno.codes">hanno.codes</a></td>
-    </tr>
-    <tr>
-        <td style="text-align: right; vertical-align: middle;"><img width="20%"
-                data-src="img/icons/bluesky.png" class="no-background" /></td>
-        <td style="vertical-align: middle;"><a
-                href="https://bsky.app/profile/hanno.codes">@hanno.codes</a></td>
-    </tr>
-    <tr>
-        <td style="text-align: right; vertical-align: middle;"><img width="20%"
-                data-src="img/icons/twitter-white.png" class="no-background" /></td>
-        <td style="vertical-align: middle;"><a
-                href="https://www.twitter.com/hannotify">@hannotify</a></td>
-    </tr>
-    <tr>
-        <td style="text-align: right; vertical-align: middle;"><img width="20%"
-                data-src="img/icons/envelope.png" class="no-background" /></td>
-        <td style="vertical-align: middle;"><a
-                href="mailto:hanno.embregts@infosupport.com">hanno.embregts@infosupport.com</a></td>
-    </tr>
+<table style="font-size: 120%">
+<tr>
+<td style="text-align: right; vertical-align: middle; width: 15%"><i
+        class="fa-brands fa-slideshare"></i></td>
+<td colspan="3" style="vertical-align: middle;"><a
+        href="https://knownow.infosupport.com/spaces/SPREEK/pages/298493235/Presenteer+met+impact">knownow.infosupport.com</a>
+</td>
+</tr>
+<tr>
+<td style="text-align: right; vertical-align: middle;"><i class="fa-solid fa-globe"></i>
+</td>
+<td colspan="3" style="vertical-align: middle;"><a
+        href="https://hanno.codes">hanno.codes</a></td>
+</tr>
+<tr>
+<td style="text-align: right; vertical-align: middle;"><i class="fa-brands fa-bluesky"></i>
+</td>
+<td style="vertical-align: middle;"><a
+        href="https://bsky.app/profile/hanno.codes">@hanno.codes</a></td>
+<td style="text-align: right; vertical-align: middle;"><i class="fa-brands fa-linkedin"></i>
+</td>
+<td style="vertical-align: middle;"><a
+        href="https://www.linkedin.com/in/hannodotcodes/">/in/hannodotcodes</a></td>
+</tr>
+<tr>
+<td style="text-align: right; vertical-align: middle;"><i
+        class="fa-regular fa-envelope"></i></td>
+<td colspan="3" style="vertical-align: middle;"><a
+        href="">hanno&#8203.&#8203embregts&#8203@&#8203infosupport&#8203.&#8203com</a></td>
+</tr>
 </table>

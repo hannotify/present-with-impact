@@ -79,6 +79,8 @@ Dus grijp de aandacht direct.
 
 ## Wat werkt niet?
 
+
+
 note:
 
 Jezelf eindeloos voorstellen met alles erop en eraan
@@ -93,6 +95,24 @@ Jezelf eindeloos voorstellen met alles erop en eraan
 
 Hakkelen, stamelen, je laten afleiden door tijdsdruk/omgeving/microfoon etc.
 
+---
+
+## OK, dus jezelf voorstellen aan het begin is dus echt een no-go?
+
+note:
+Nou, dat hangt ervan af...
+
+---
+
+<!-- .slide: data-background-iframe="https://www.youtube.com/embed/9HJ0AHfx7BE" -->
+
+note:
+Wat doet Obama hier anders?
+
+---
+
+note:
+
 * Vergelijk het met netwerken in een kroeg.
 * Je stapt op een groep mensen af, en wat zeg je dan?
 * [voorstellen]
@@ -103,23 +123,25 @@ Hakkelen, stamelen, je laten afleiden door tijdsdruk/omgeving/microfoon etc.
 
 ## Wat werkt wel?
 
-* "Once upon a time" <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Een vraag, waar iedereen het antwoord op wil weten <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Een vraag stellen <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Een verrassende uitspraak doen <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Een verhaal vertellen ("once upon a time") <!-- .element: class="fragment fade-in-then-semi-out" -->
 * Een voorwerp gebruiken <!-- .element: class="fragment fade-in-then-semi-out" -->
-* Controversieel feit poneren <!-- .element: class="fragment fade-in-then-semi-out" -->
+* Je publiek iets beloven ("what's in it for them?")<!-- .element: class="fragment fade-in-then-semi-out" -->
 
-Het doel: de interactie met je publiek op gang krijgen! <!-- .element: class="fragment fade-in-then-semi-out" -->
+Het doel: je publiek nieuwsgierig maken! <!-- .element: class="fragment fade-in-then-semi-out" -->
 
 <br/>
 <small class="fragment">
-  (Conor Neil - How to start a speech? -
-  <a href="https://youtu.be/w82a1FT5o88">youtu.be/w82a1FT5o88</a>)
+  (Philipp Humm - How to Start a Speech That Makes People Whisper ‘Damn, that’s good.’ -
+  <a href="https://www.youtu.be/9HJ0AHfx7BE">https://www.youtu.be/9HJ0AHfx7BE</a>)
 </small>
 
 note:
 Vraag: welke manier gebruikte ik aan het begin?
 
 Deze manieren zijn niet het doel op zich, maar moeten het doel dienen.
+Dus doe ze niet gelijk allemaal; kies er 1 uit die je goed vindt passen.
 
 ---
 
